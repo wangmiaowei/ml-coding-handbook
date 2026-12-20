@@ -1,0 +1,6 @@
+torch>=2.2
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+jupyterlab>=4.0
+torchvision>=0.17  # optional: only used for cross-checks in chapters 16-17
