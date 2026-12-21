@@ -89,12 +89,14 @@ Chapter 02 is inspired by Sasha Rush's [Tensor Puzzles](https://github.com/srush
 If this handbook helps your work or teaching, please cite it. GitHub's **Cite this repository** button (right sidebar) gives APA and BibTeX from [`CITATION.cff`](CITATION.cff); the BibTeX entry below can be pasted straight into Overleaf:
 
 ```bibtex
-@misc{wang2026mlcodinghandbook,
-  author       = {Wang, Miaowei},
-  title        = {{ML Coding Handbook}: A Hands-On Textbook for Machine Learning Coding Interviews},
-  year         = {2026},
-  howpublished = {\url{https://github.com/wangmiaowei/ml-coding-handbook}},
-  note         = {GitHub repository}
+@software{wang2026mlcodinghandbook,
+  author    = {Wang, Miaowei},
+  title     = {{ML Coding Handbook}: A Hands-On Textbook for Machine Learning Coding Interviews},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {v1.0.0},
+  doi       = {10.5281/zenodo.25470881},
+  url       = {https://doi.org/10.5281/zenodo.25470881}
 }
 ```
 

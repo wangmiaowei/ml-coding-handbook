@@ -6,7 +6,8 @@ authors:
   - family-names: Wang
     given-names: Miaowei
 repository-code: "https://github.com/wangmiaowei/ml-coding-handbook"
-url: "https://github.com/wangmiaowei/ml-coding-handbook"
+url: "https://doi.org/10.5281/zenodo.25470881"
+doi: 10.5281/zenodo.25470881
 abstract: >-
   A 30-chapter hands-on textbook for machine learning coding interviews.
   Each chapter pairs rigorous explanations and derivations with a practice
