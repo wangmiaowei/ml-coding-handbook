@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this handbook, please cite it as below."
+title: "ML Coding Handbook: A Hands-On Textbook for Machine Learning Coding Interviews"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Miaowei
+repository-code: "https://github.com/wangmiaowei/ml-coding-handbook"
+url: "https://github.com/wangmiaowei/ml-coding-handbook"
+abstract: >-
+  A 30-chapter hands-on textbook for machine learning coding interviews.
+  Each chapter pairs rigorous explanations and derivations with a practice
+  notebook and a reference-solution notebook whose value-based tests accept
+  any correct implementation. Topics range from tensor fundamentals,
+  numerics and backpropagation through normalization, attention, language
+  models and LLM serving to vision operations, diffusion and flow models,
+  evaluation code, practical engineering and timed mock interviews.
+keywords:
+  - machine learning
+  - deep learning
+  - coding interview
+  - PyTorch
+  - textbook
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-21"

@@ -83,5 +83,18 @@ python verify.py         # run every reference solution and its tests
 ## Acknowledgements
 Chapter 02 is inspired by Sasha Rush's [Tensor Puzzles](https://github.com/srush/Tensor-Puzzles) (MIT). The book also draws on ideas popularised by Andrej Karpathy's [Neural Networks: Zero to Hero](https://github.com/karpathy/nn-zero-to-hero) and nanoGPT, and Stanford's CS231n. Papers are cited where their methods appear.
 
+## Citation
+If this handbook helps your work or teaching, please cite it. GitHub's **Cite this repository** button (right sidebar) gives APA and BibTeX from [`CITATION.cff`](CITATION.cff); the BibTeX entry below can be pasted straight into Overleaf:
+
+```bibtex
+@misc{wang2026mlcodinghandbook,
+  author       = {Wang, Miaowei},
+  title        = {{ML Coding Handbook}: A Hands-On Textbook for Machine Learning Coding Interviews},
+  year         = {2026},
+  howpublished = {\url{https://github.com/wangmiaowei/ml-coding-handbook}},
+  note         = {GitHub repository}
+}
+```
+
 ## License
 [MIT](LICENSE)
