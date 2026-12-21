@@ -1,5 +1,7 @@
 # ML Coding Handbook
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25470881.svg)](https://doi.org/10.5281/zenodo.25470881)
+
 A hands-on textbook for **ML coding interviews**: 30 Jupyter chapters that teach you to implement machine-learning building blocks from first principles, test them, explain them out loud, and adapt them when the interviewer changes the constraints.
 
 Each chapter explains the idea, works an example, then gives you exercises with tests. Every exercise has a reference solution, and the tests check **what your code computes, not how you wrote it**.
